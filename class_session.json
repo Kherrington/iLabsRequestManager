@@ -1,65 +1,137 @@
 [
   {
-    "date": "2026-07-07",
-    "instructor": "Kari",
+    "date": "2026-11-13",
+    "instructor": "Kari Herrington",
     "time": "3pm",
-    "location": "GH 261",
+    "location": "",
     "students": [
       {
-        "name": "Yanchang Bian",
-        "pi": "Dengke Ma"
+        "name": "Akito Shindo",
+        "pi": "Moslehi, Javid (UCSF) Lab"
       },
       {
-        "name": "Ei Fukumoto",
-        "pi": "Julius, David (UCSF) Lab"
+        "name": "Emma Winkler",
+        "pi": "DeRisi, Joe (UCSF) Lab"
       },
       {
-        "name": "Kassandra Romo",
-        "pi": "Alexandra Nelson"
+        "name": "Derek Thai",
+        "pi": "Julius"
       }
     ]
   },
   {
-    "date": "2026-07-13",
+    "date": "2026-10-30",
     "instructor": "Julia Martin",
-    "time": "10:30am",
-    "location": "S271",
+    "time": "",
+    "location": "",
     "students": [
       {
-        "name": "Angelina Guo",
-        "pi": "Mark Vonzastrow"
+        "name": "Culley, Miranda",
+        "pi": "Hata"
       },
       {
-        "name": "Valencia Fernandes",
-        "pi": "LAKKARAJU, APARNA (UCSF) Lab"
-      },
-      {
-        "name": "Abdallah Hussien",
-        "pi": "Pearce, David (UCSF) Lab"
+        "name": "Shixian Du",
+        "pi": "SEO, YOUNGHO (UCSF) Lab"
       }
     ]
   },
   {
-    "date": "2026-07-23",
+    "date": "2026-10-30",
+    "instructor": "Kari Herrington",
+    "time": "",
+    "location": "",
+    "students": [
+      {
+        "name": "Aurchana Manickavasagan",
+        "pi": "COOL, ABIGAIL (UCSF) Lab"
+      },
+      {
+        "name": "Zerda Afanador,\nNico\nlas",
+        "pi": "Wendy Yue"
+      }
+    ]
+  },
+  {
+    "date": "2026-10-15",
+    "instructor": "Kari Herrington",
+    "time": "2pm",
+    "location": "",
+    "students": [
+      {
+        "name": "Jonathan Tai",
+        "pi": "Jain, Isha (UCSF) Lab"
+      },
+      {
+        "name": "Yucheng Yin",
+        "pi": "Lu, Rongze (UCSF) Lab"
+      }
+    ]
+  },
+  {
+    "date": "2026-10-05",
     "instructor": "Julia Martin",
     "time": "1pm",
     "location": "",
     "students": [
       {
-        "name": "Teerithveen Pasricha",
-        "pi": "Liu, John  (UCSF) Lab"
+        "name": "Hailey Mendelsohn",
+        "pi": "COOL, ABIGAIL (UCSF) Lab"
+      }
+    ]
+  },
+  {
+    "date": "2026-09-22",
+    "instructor": "",
+    "time": "",
+    "location": "",
+    "students": [
+      {
+        "name": "Eliza Rhee",
+        "pi": "Nelson, Alexandra (UCSF) Lab"
       },
       {
-        "name": "Shamik Mascharak",
-        "pi": "Sheppard, Dean (UCSF) Lab"
+        "name": "Sang Ah Kim",
+        "pi": "Kortemme, Tanja (UCSF) Lab"
       },
       {
-        "name": "Wonhee Lee",
-        "pi": "Gartner, Zev (UCSF) Lab"
+        "name": "Elsa Dean-Muncie",
+        "pi": "Nelson, Alexandra (UCSF) Lab"
+      }
+    ]
+  },
+  {
+    "date": "2026-09-15",
+    "instructor": "Kari Herrington",
+    "time": "2pm",
+    "location": "S271",
+    "students": [
+      {
+        "name": "Arren Chavez Ramsey",
+        "pi": "Pleasure, Sam (UCSF) Lab"
       },
       {
-        "name": "Tyler Edwards",
-        "pi": "Alan Baik"
+        "name": "Yunhan Jiang",
+        "pi": "Ashworth, Alan (UCSF) Lab"
+      }
+    ]
+  },
+  {
+    "date": "2026-08-19",
+    "instructor": "Kari Herrington",
+    "time": "2pm",
+    "location": "261",
+    "students": [
+      {
+        "name": "Lingling Zhang",
+        "pi": "Jia, Bill (UCSF) Lab"
+      },
+      {
+        "name": "Emma Abbate",
+        "pi": "Lang, Di (UCSF) Lab"
+      },
+      {
+        "name": "Yujun Xu",
+        "pi": "Baik, Alan (UCSF) Lab"
       }
     ]
   },
@@ -88,58 +160,486 @@
     ]
   },
   {
-    "date": "2026-08-19",
-    "instructor": "Kari Herrington",
-    "time": "2pm",
-    "location": "261",
-    "students": [
-      {
-        "name": "Lingling Zhang",
-        "pi": "Jia, Bill (UCSF) Lab"
-      },
-      {
-        "name": "Emma Abbate",
-        "pi": "Lang, Di (UCSF) Lab"
-      },
-      {
-        "name": "Yujun Xu",
-        "pi": "Baik, Alan (UCSF) Lab"
-      }
-    ]
-  },
-  {
-    "date": "2026-09-15",
-    "instructor": "Kari Herrington",
-    "time": "2pm",
-    "location": "S271",
-    "students": [
-      {
-        "name": "Arren Chavez Ramsey",
-        "pi": "Pleasure, Sam (UCSF) Lab"
-      },
-      {
-        "name": "Yunhan Jiang",
-        "pi": "Ashworth, Alan (UCSF) Lab"
-      }
-    ]
-  },
-  {
-    "date": "2026-09-22",
-    "instructor": "",
-    "time": "",
+    "date": "2026-07-23",
+    "instructor": "Julia Martin",
+    "time": "1pm",
     "location": "",
     "students": [
       {
-        "name": "Eliza Rhee",
-        "pi": "Nelson, Alexandra (UCSF) Lab"
+        "name": "Teerithveen Pasricha",
+        "pi": "Liu, John  (UCSF) Lab"
       },
       {
-        "name": "Sang Ah Kim",
-        "pi": "Kortemme, Tanja (UCSF) Lab"
+        "name": "Shamik Mascharak",
+        "pi": "Sheppard, Dean (UCSF) Lab"
       },
       {
-        "name": "Elsa Dean-Muncie",
-        "pi": "Nelson, Alexandra (UCSF) Lab"
+        "name": "Wonhee Lee",
+        "pi": "Gartner, Zev (UCSF) Lab"
+      },
+      {
+        "name": "Tyler Edwards",
+        "pi": "Alan Baik"
+      }
+    ]
+  },
+  {
+    "date": "2026-07-13",
+    "instructor": "Julia Martin",
+    "time": "10:30am",
+    "location": "S271",
+    "students": [
+      {
+        "name": "Angelina Guo",
+        "pi": "Mark Vonzastrow"
+      },
+      {
+        "name": "Valencia Fernandes",
+        "pi": "LAKKARAJU, APARNA (UCSF) Lab"
+      },
+      {
+        "name": "Abdallah Hussien",
+        "pi": "Pearce, David (UCSF) Lab"
+      },
+      {
+        "name": "Shamik Mascharak",
+        "pi": "Sheppard, Dean (UCSF) Lab"
+      }
+    ]
+  },
+  {
+    "date": "2026-07-07",
+    "instructor": "Kari",
+    "time": "3pm",
+    "location": "GH 261",
+    "students": [
+      {
+        "name": "Yanchang Bian",
+        "pi": "Dengke Ma"
+      },
+      {
+        "name": "Ei Fukumoto",
+        "pi": "Julius, David (UCSF) Lab"
+      },
+      {
+        "name": "Kassandra Romo",
+        "pi": "Alexandra Nelson"
+      }
+    ]
+  },
+  {
+    "date": "2026-06-10",
+    "instructor": "Kari",
+    "time": "1pm",
+    "location": "",
+    "students": [
+      {
+        "name": "ya-chu chang",
+        "pi": "Yuh Nung Jan"
+      }
+    ]
+  },
+  {
+    "date": "2026-05-26",
+    "instructor": "Kari",
+    "time": "3pm",
+    "location": "",
+    "students": [
+      {
+        "name": "Kamyar Yazdani",
+        "pi": "James Wells"
+      }
+    ]
+  },
+  {
+    "date": "2026-05-13",
+    "instructor": "Kari",
+    "time": "2pm (S202)",
+    "location": "",
+    "students": [
+      {
+        "name": "Nadia Allen-Gardizi",
+        "pi": "Anwar, Mekhail"
+      }
+    ]
+  },
+  {
+    "date": "2026-05-06",
+    "instructor": "Julia",
+    "time": "10am",
+    "location": "",
+    "students": [
+      {
+        "name": "Saed Fathi",
+        "pi": "Ken Nakamura & Claire Clelland"
+      }
+    ]
+  },
+  {
+    "date": "2026-04-27",
+    "instructor": "Kari",
+    "time": "1pm",
+    "location": "",
+    "students": [
+      {
+        "name": "zheyuan ling",
+        "pi": "Fu lab came previously 2/25/26 told didn't"
+      }
+    ]
+  },
+  {
+    "date": "2026-04-22",
+    "instructor": "Micaela",
+    "time": "1pm",
+    "location": "",
+    "students": [
+      {
+        "name": "Siyun Du",
+        "pi": "GeetaNarlikar"
+      }
+    ]
+  },
+  {
+    "date": "2026-04-17",
+    "instructor": "Julia",
+    "time": "9am",
+    "location": "",
+    "students": [
+      {
+        "name": "Andres Olavarrieta",
+        "pi": "GeetaNarlikar"
+      }
+    ]
+  },
+  {
+    "date": "2026-04-07",
+    "instructor": "Micaela",
+    "time": "1:30pm (S261)",
+    "location": "",
+    "students": [
+      {
+        "name": "Jungmin Lee",
+        "pi": "Wendell Lim"
+      }
+    ]
+  },
+  {
+    "date": "2026-04-01",
+    "instructor": "Kari",
+    "time": "2pm (S261)",
+    "location": "",
+    "students": [
+      {
+        "name": "Sara Shah",
+        "pi": "Irfan Kathitira"
+      }
+    ]
+  },
+  {
+    "date": "2026-03-24",
+    "instructor": "Micaela",
+    "time": "1pm",
+    "location": "",
+    "students": [
+      {
+        "name": "Grace Qian",
+        "pi": ""
+      }
+    ]
+  },
+  {
+    "date": "2026-03-11",
+    "instructor": "Kari",
+    "time": "10:30:00",
+    "location": "",
+    "students": [
+      {
+        "name": "Lorenzo Del Castillo",
+        "pi": "Jeremy Reiter"
+      }
+    ]
+  },
+  {
+    "date": "2026-03-02",
+    "instructor": "Julia",
+    "time": "10am",
+    "location": "",
+    "students": [
+      {
+        "name": "Luke Sang",
+        "pi": "Brian Feeley"
+      }
+    ]
+  },
+  {
+    "date": "2026-02-25",
+    "instructor": "Kari",
+    "time": "3pm",
+    "location": "",
+    "students": [
+      {
+        "name": "Chen Li",
+        "pi": "Ying Hui Fu"
+      }
+    ]
+  },
+  {
+    "date": "2026-02-11",
+    "instructor": "Julia",
+    "time": "930 AM",
+    "location": "",
+    "students": [
+      {
+        "name": "Dat Nguyen",
+        "pi": "Wendell Lim"
+      }
+    ]
+  },
+  {
+    "date": "2026-02-04",
+    "instructor": "Julia",
+    "time": "2pm",
+    "location": "",
+    "students": [
+      {
+        "name": "Christopher Chen",
+        "pi": "Trevor Bivona"
+      }
+    ]
+  },
+  {
+    "date": "2026-01-30",
+    "instructor": "Micaela",
+    "time": "2pm (S261)",
+    "location": "",
+    "students": [
+      {
+        "name": "Cristina Dabaco",
+        "pi": "Joe Deresi"
+      }
+    ]
+  },
+  {
+    "date": "2026-01-22",
+    "instructor": "",
+    "time": "3:30pm",
+    "location": "",
+    "students": [
+      {
+        "name": "Yijie Zhang",
+        "pi": "Arun Padmanabhan"
+      }
+    ]
+  },
+  {
+    "date": "2026-01-14",
+    "instructor": "Kari",
+    "time": "2pm",
+    "location": "",
+    "students": [
+      {
+        "name": "Siri Tantry",
+        "pi": "Bill jia"
+      }
+    ]
+  },
+  {
+    "date": "2026-01-05",
+    "instructor": "Micaela",
+    "time": "1pm",
+    "location": "",
+    "students": [
+      {
+        "name": "Bezawit Danna",
+        "pi": "Aparna Lakkaraju"
+      }
+    ]
+  },
+  {
+    "date": "2025-12-15",
+    "instructor": "Micaela",
+    "time": "10am",
+    "location": "",
+    "students": [
+      {
+        "name": "Anna Lu Gan",
+        "pi": "Trevor Fidler"
+      }
+    ]
+  },
+  {
+    "date": "2025-12-08",
+    "instructor": "Micaela",
+    "time": "10am",
+    "location": "",
+    "students": [
+      {
+        "name": "Reid Scheinman",
+        "pi": "Jeffrey Olgin"
+      }
+    ]
+  },
+  {
+    "date": "2025-11-24",
+    "instructor": "Julia",
+    "time": "10am",
+    "location": "",
+    "students": [
+      {
+        "name": "Karis Phillip-Felix",
+        "pi": "Mark von zastrow"
+      }
+    ]
+  },
+  {
+    "date": "2025-11-17",
+    "instructor": "Kari",
+    "time": "10am",
+    "location": "",
+    "students": [
+      {
+        "name": "Chetan Aditya",
+        "pi": "Diego Calderon"
+      }
+    ]
+  },
+  {
+    "date": "2025-11-10",
+    "instructor": "Micaela",
+    "time": "10am",
+    "location": "",
+    "students": [
+      {
+        "name": "Andrew Miller",
+        "pi": "Robert Edwards"
+      }
+    ]
+  },
+  {
+    "date": "2025-11-02",
+    "instructor": "Julia",
+    "time": "1pm",
+    "location": "",
+    "students": [
+      {
+        "name": "Allison Wong",
+        "pi": "Dean Sheppard"
+      }
+    ]
+  },
+  {
+    "date": "2025-10-29",
+    "instructor": "Kari",
+    "time": "2pm",
+    "location": "",
+    "students": [
+      {
+        "name": "Alisha Shah",
+        "pi": "Gabriel Loeb"
+      }
+    ]
+  },
+  {
+    "date": "2025-10-20",
+    "instructor": "Julia",
+    "time": "10am",
+    "location": "",
+    "students": [
+      {
+        "name": "Thomas Gentry",
+        "pi": "Tyson Kim"
+      }
+    ]
+  },
+  {
+    "date": "2025-10-07",
+    "instructor": "Kari",
+    "time": "1pm",
+    "location": "",
+    "students": [
+      {
+        "name": "Isabella Wischik",
+        "pi": "Orion Weiner"
+      }
+    ]
+  },
+  {
+    "date": "2025-09-29",
+    "instructor": "Nico",
+    "time": "10am",
+    "location": "",
+    "students": [
+      {
+        "name": "Enzo Takagi",
+        "pi": "David Pearce"
+      }
+    ]
+  },
+  {
+    "date": "2026-11-20",
+    "instructor": "",
+    "time": "2pm",
+    "location": "",
+    "students": [
+      {
+        "name": "Claire Huguenard",
+        "pi": "Dubal, Dena (UCSF) Lab"
+      },
+      {
+        "name": "Jishnu Steffen",
+        "pi": "Yeh, Iwei (UCSF) Lab"
+      },
+      {
+        "name": "Sadie Potts",
+        "pi": "Powanall"
+      },
+      {
+        "name": "Haiyin He",
+        "pi": "Charles Craik"
+      }
+    ]
+  },
+  {
+    "date": "2026-11-20",
+    "instructor": "Julia Martin",
+    "time": "2pm",
+    "location": "",
+    "students": [
+      {
+        "name": "Nate Green",
+        "pi": "Kheirbek, Mazen (UCSF) Lab"
+      },
+      {
+        "name": "Micah Fernando",
+        "pi": "Shokat, Kevan (UCSF) Lab"
+      },
+      {
+        "name": "Jackson Crane",
+        "pi": "Pownall, Mark (UCSF) Lab"
+      }
+    ]
+  },
+  {
+    "date": "2026-12-01",
+    "instructor": "Kari Herrington",
+    "time": "1pm",
+    "location": "",
+    "students": [
+      {
+        "name": "Fiona Camakaka",
+        "pi": "Pownall, Mark (UCSF) Lab"
+      },
+      {
+        "name": "Parleen Pandher",
+        "pi": "Vaisse, Christian (UCSF) Lab"
+      },
+      {
+        "name": "Coralie Alexandre",
+        "pi": "Vassie"
+      },
+      {
+        "name": "Shichen Liu",
+        "pi": "Lim, Wendell (UCSF) Lab"
       }
     ]
   }
